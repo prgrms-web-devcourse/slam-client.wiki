@@ -1,22 +1,21 @@
 # Slam 기능 톺아보기
-0. Splash 페이지
+## Splash 페이지
 
 | splash 화면                                                                                                                                           | 익명 유저로 지도 탐색                                                                                                                                     |
 | -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <p align="center"><img src="https://user-images.githubusercontent.com/84858773/147068207-5cdef085-b432-4abc-927c-f99436960530.gif" width="40%"/></p> | <p align="center"><img src="https://user-images.githubusercontent.com/84858773/147069520-2dc00612-734f-4d75-aba2-387629715f63.gif" width="40%"/></p> |
+| <p align="center"><img src="https://user-images.githubusercontent.com/84858773/147068207-5cdef085-b432-4abc-927c-f99436960530.gif" width="300px"/></p> | <p align="center"><img src="https://user-images.githubusercontent.com/84858773/147069520-2dc00612-734f-4d75-aba2-387629715f63.gif" width="300px"/></p> |
 
 <br>
 
-1. 카카오 로그인 / 로그아웃
-카카오 로그인
-<p align="center"><img src="https://user-images.githubusercontent.com/84858773/147070340-9e6bcb8b-e127-44df-a7d8-09a9d0370284.png" width="40%"/></p>
+## 카카오 로그인 / 로그아웃
 
-로그아웃
-<p align="center"><img src="https://user-images.githubusercontent.com/84858773/147069988-b4c94d1d-f5b6-480f-b210-040d10564409.gif" width="40%"/></p>
+| 카카오 로그인                                                                                                                                           | 로그아웃                                                                                                                                     |
+| -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <p align="center"><img src="https://user-images.githubusercontent.com/84858773/147070340-9e6bcb8b-e127-44df-a7d8-09a9d0370284.png" width="300px"/></p> | <p align="center"><img src="https://user-images.githubusercontent.com/84858773/147069988-b4c94d1d-f5b6-480f-b210-040d10564409.gif" width="300px"/></p> |
 
 <br>
 
-2. 탐색 페이지
+## 탐색 페이지
 시간대에 따라 달라지는 데이터
 <img src="https://user-images.githubusercontent.com/84858773/147084175-b535cef0-b147-4fbf-8950-435d4cdc8895.gif" width="40%"/>
 
