@@ -18,10 +18,10 @@
 
 2. 탐색 페이지
 시간대에 따라 달라지는 데이터
-<img src="https://im6.ezgif.com/tmp/ezgif-6-eb4079d13a.gif" width="40%"/>
+<img src="https://user-images.githubusercontent.com/84858773/147084175-b535cef0-b147-4fbf-8950-435d4cdc8895.gif" width="40%"/>
 
 날짜별로 달라지는 데이터
-<img src="https://im6.ezgif.com/tmp/ezgif-6-0d78df1cd4.gif" width="40%"/>
+<img src="https://user-images.githubusercontent.com/84858773/147083670-59fc0335-c9dc-4156-a74c-fde80b206b6d.gif" width="40%"/>
 
 특정 코트 정보 조회 및 즐겨찾기
 <img src="https://user-images.githubusercontent.com/84858773/147075206-9eb4c87a-74b2-4570-9f97-d9bcc02bb9ec.gif" width="40%"/>
